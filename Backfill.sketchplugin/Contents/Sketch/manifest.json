@@ -1,0 +1,37 @@
+{
+  "name": "Backfill",
+  "identifier": "com.dfmedrano.sketchplugins.backfill",
+  "description": "Turn on Include fills as content for Frames migrated from Sketch 101 and earlier, so prototypes show their fills instead of black.",
+  "author": "Jorge Medrano",
+  "version": "1.0.0",
+  "appcast": false,
+  "compatibleVersion": "2026.1",
+  "bundleVersion": 1,
+  "commands": [
+    {
+      "name": "Include Fills in Selection",
+      "identifier": "includeFillsInSelection",
+      "script": "backfill.js",
+      "handler": "includeFillsInSelection",
+      "description": "Turn on Include fills as content for the selected Frames"
+    },
+    {
+      "name": "Include Fills on Page",
+      "identifier": "includeFillsOnPage",
+      "script": "backfill.js",
+      "handler": "includeFillsOnPage",
+      "description": "Turn on Include fills as content for every top-level Frame on this page"
+    },
+    {
+      "name": "Include Fills in Document",
+      "identifier": "includeFillsInDocument",
+      "script": "backfill.js",
+      "handler": "includeFillsInDocument",
+      "description": "Turn on Include fills as content for every top-level Frame in this document"
+    }
+  ],
+  "menu": {
+    "title": "Backfill",
+    "items": ["includeFillsInSelection", "includeFillsOnPage", "includeFillsInDocument"]
+  }
+}
